@@ -1,9 +1,11 @@
 import Day_1.DayOne;
+import Day_2.DayTwo;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() throws IOException {
-    DayOne test = new DayOne();
-    test.solvePartOne();
-    test.solvePartTwo();
+    DayOne dayOne = new DayOne();
+    dayOne.solvePartOne();
+    dayOne.solvePartTwo();
+
+    DayTwo dayTwo = new DayTwo();
+    dayTwo.solvePartOne();
 }
