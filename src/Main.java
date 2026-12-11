@@ -8,4 +8,5 @@ void main() throws IOException {
 
     DayTwo dayTwo = new DayTwo();
     dayTwo.solvePartOne();
+    dayTwo.solvePartTwo();
 }
